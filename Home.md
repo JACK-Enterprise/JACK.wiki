@@ -9,6 +9,8 @@ Welcome to the JACK wiki!
 
 # Future ideas
 * Adding different view mode (2D, Globe, 2.5D)
+* Adding glTF loader
+* Support <a href="https://github.com/AnalyticalGraphicsInc/3d-tiles">3D Tiles</a> by <a href="https://cesiumjs.org/index.html">Cesium</a> 
 
 # Already done 
 * Defined the core package
